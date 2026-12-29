@@ -65,7 +65,7 @@ body {
   /* text-align: left; */
   padding: 6rem 2rem 4rem;
   overflow: hidden;
-  background: var(--bg-hover);
+  background: var(--bg-light);
   margin-bottom: 0;
 }
 
