@@ -1,0 +1,15 @@
+:root {
+  --bg: #222120;
+  --bg-light: #2d2c2b;
+  --bg-hover: #3a3836;
+  --text: #f0ece4;
+  --text-muted: #8a8478;
+  --primary: #b48919;
+  --primary-light: #d4b86a;
+  --primary-dark: #9a7415;
+  --secondary: #7a5c12;
+  --accent: #b48919;
+  --accent-dark: #7a5c12;
+  --border: #4d4a46;
+  --white: #f5f5f5;
+}

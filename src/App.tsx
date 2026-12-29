@@ -148,12 +148,12 @@ const App: Component = () => {
       <header class="hero">
         <div class="hero-logo">
           <img
-            src={`${import.meta.env.BASE_URL}images/NP-light.png`}
-            alt="Nails by Phondy"
+            src={`${import.meta.env.BASE_URL}images/MNS.png`}
+            alt="Maniq Nail Studio"
           />
         </div>
         <div class="hero-content">
-          <h1>Nails by Phondy</h1>
+          <h1 class="sr-only">Maniq Nail Studio</h1>
           <p>
           Professional nail care at your convenience
           </p>
