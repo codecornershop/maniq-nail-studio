@@ -587,7 +587,7 @@ button[type="submit"]:hover {
   .container { padding: 0 1.5rem; }
   section { padding: 3rem 0; }
   .hero {
-    min-height: 60vh;
+    min-height: 40vh;
     padding: 3rem 1.5rem 2.5rem;
   }
   
