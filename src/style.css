@@ -601,7 +601,6 @@ button[type="submit"]:hover {
     transform: translateX(-50%);
     width: 60vw;
     max-width: 280px;
-    opacity: 0.09;
   }
 
   form {
