@@ -65,7 +65,12 @@ body {
   /* text-align: left; */
   padding: 6rem 2rem 4rem;
   overflow: hidden;
-  background: var(--bg-light);
+  background: linear-gradient(
+    180deg,
+    #b48919 0%,
+    #715b22 55%,
+    #2d2c2d 100%
+  );
   margin-bottom: 0;
 }
 
