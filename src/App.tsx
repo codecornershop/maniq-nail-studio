@@ -148,7 +148,7 @@ const App: Component = () => {
       <header class="hero">
         <div class="hero-logo">
           <img
-            src={`${import.meta.env.BASE_URL}images/MNS.png`}
+            src={`${import.meta.env.BASE_URL}images/MNS2.png`}
             alt="Maniq Nail Studio"
           />
         </div>
