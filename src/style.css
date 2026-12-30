@@ -78,7 +78,6 @@ body {
   left: -2rem;*/
   width: 45vw;
   max-width: 600px;
-  opacity: 1;
   pointer-events: none;
   z-index: 0;
 }
